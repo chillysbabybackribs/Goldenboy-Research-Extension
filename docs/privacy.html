@@ -10,34 +10,34 @@
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body class="site-body">
-    <div class="ambient ambient-left"></div>
-    <div class="ambient ambient-right"></div>
+  <body>
+    <div class="page">
+      <div class="background-glow background-glow-left"></div>
+      <div class="background-glow background-glow-right"></div>
 
-    <div class="page-shell page-shell-narrow">
-      <header class="site-header site-header-compact">
-        <a class="brand-mark" href="./index.html">
-          <span class="brand-mark__dot"></span>
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="brand-dot"></span>
           <span>AI Search Assistant</span>
         </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a class="site-nav__link" href="./index.html">Home</a>
-          <a class="site-nav__link" href="mailto:support@example.com">Support</a>
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="./index.html">Home</a>
+          <a class="nav-link" href="mailto:support@example.com">Support</a>
         </nav>
       </header>
 
-      <main class="privacy-layout">
-        <section class="privacy-hero">
+      <main class="content content-narrow">
+        <section class="policy-hero">
           <p class="eyebrow">Privacy Policy</p>
           <h1>How AI Search Assistant handles page context, browsing activity, and settings.</h1>
           <p class="lede">
-            This page describes the categories of data the extension may access, how that data is used to provide the
+            This policy describes the data categories the extension may access, how that data is used to provide the
             product, and the limits placed on transfer and reuse.
           </p>
         </section>
 
-        <section class="policy-layout">
-          <article class="policy-block">
+        <section class="policy-grid">
+          <article class="panel">
             <h2>What the extension accesses</h2>
             <p>
               AI Search Assistant can access the active tab, page text and URLs that the user asks it to analyze,
@@ -45,7 +45,7 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>What data may be handled</h2>
             <p>
               The extension may handle website content from the current page or research pages chosen by the user,
@@ -54,7 +54,7 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>How data is used</h2>
             <p>
               Data is used only to provide the extension's user-facing features, including answering questions about the
@@ -63,7 +63,7 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>Third-party services and sharing</h2>
             <p>
               If the user enters an Anthropic API key, requests and relevant page content may be sent to Anthropic to
@@ -73,7 +73,7 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>Storage and retention</h2>
             <p>
               The extension stores settings, including the selected model and user-provided API key, in browser storage
@@ -82,7 +82,7 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>Limited use statement</h2>
             <p>
               This extension uses website content and browsing activity only to provide or improve its user-facing
@@ -91,11 +91,9 @@
             </p>
           </article>
 
-          <article class="policy-block">
+          <article class="panel">
             <h2>Contact</h2>
-            <p>
-              Replace <strong>support@example.com</strong> with your real support contact before publishing.
-            </p>
+            <p>Replace <strong>support@example.com</strong> with your real support contact before publishing.</p>
           </article>
         </section>
       </main>
