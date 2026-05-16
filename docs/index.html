@@ -10,70 +10,162 @@
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>
+  <body class="site-body">
+    <div class="ambient ambient-left"></div>
+    <div class="ambient ambient-right"></div>
+
     <div class="page-shell">
-      <header class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow">Chrome Extension</p>
-          <h1>AI Search Assistant</h1>
-          <p class="lede">
-            A browser side panel for active-page answers, web research, and source-aware AI help without losing your
-            place.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="./privacy.html">Privacy</a>
-            <a class="button button-secondary" href="mailto:support@example.com">Contact Support</a>
-          </div>
-        </div>
-        <section class="hero-card" aria-label="Product summary">
-          <div class="signal signal-live"></div>
-          <p class="card-label">Built for focused browsing</p>
-          <ul class="feature-list">
-            <li>Ask questions about the page you are already reading</li>
-            <li>Guide research with sources you can inspect yourself</li>
-            <li>Keep work inside a compact side panel workflow</li>
-          </ul>
-        </section>
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">
+          <span class="brand-mark__dot"></span>
+          <span>AI Search Assistant</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="site-nav__link" href="./privacy.html">Privacy</a>
+          <a class="site-nav__link" href="mailto:support@example.com">Support</a>
+        </nav>
       </header>
 
-      <main>
-        <section class="panel-grid" aria-label="Highlights">
-          <article class="panel">
+      <main class="landing-layout">
+        <section class="hero-panel">
+          <div class="hero-copy">
+            <p class="eyebrow">Chrome Side Panel Extension</p>
+            <h1>Research in the tab you are already thinking inside.</h1>
+            <p class="lede">
+              AI Search Assistant keeps the page, the question, and the outside evidence in one tight workspace so you
+              can investigate without breaking flow.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="./privacy.html">View Privacy Policy</a>
+              <a class="button button-secondary" href="mailto:support@example.com">Contact Support</a>
+            </div>
+
+            <dl class="hero-metrics">
+              <div>
+                <dt>Current page aware</dt>
+                <dd>Reads the page you ask about</dd>
+              </div>
+              <div>
+                <dt>Research driven</dt>
+                <dd>Checks outside sources you choose</dd>
+              </div>
+              <div>
+                <dt>Side-panel first</dt>
+                <dd>Stays compact while you browse</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="hero-stage" aria-label="Product preview">
+            <div class="stage-browser">
+              <div class="stage-browser__bar">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="stage-browser__content">
+                <div class="stage-page">
+                  <div class="stage-page__pill">Current page</div>
+                  <div class="stage-page__headline"></div>
+                  <div class="stage-page__headline stage-page__headline--short"></div>
+                  <div class="stage-page__copy"></div>
+                  <div class="stage-page__copy stage-page__copy--short"></div>
+                  <div class="stage-page__cards">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+                <div class="stage-panel">
+                  <div class="stage-panel__top">
+                    <p>AI Search Assistant</p>
+                    <span>Live research</span>
+                  </div>
+                  <div class="chat-bubble chat-bubble-user">
+                    Is this page saying anything concrete, and what do outside sources suggest?
+                  </div>
+                  <div class="chat-bubble chat-bubble-assistant">
+                    I can summarize the visible page, compare it with public sources, and keep the distinction clear.
+                  </div>
+                  <ul class="stage-list">
+                    <li>Read page evidence</li>
+                    <li>Search supporting sources</li>
+                    <li>Return a grounded answer</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="proof-strip" aria-label="Highlights">
+          <p>Built for source-aware browsing</p>
+          <p>Answers about the page in view</p>
+          <p>Outside research without tab chaos</p>
+        </section>
+
+        <section class="feature-grid" aria-label="Features">
+          <article class="feature-card feature-card-large">
             <p class="panel-kicker">What It Does</p>
-            <h2>Research with the page in view</h2>
+            <h2>Page context stays attached to the question.</h2>
             <p>
-              AI Search Assistant helps you ask follow-up questions, collect web evidence, and stay grounded in the tab
-              you are actually using.
+              The extension is designed for moments where a plain chat box is not enough. It can read the active page,
+              track the visible context, and answer with that page in mind instead of pretending the browser does not
+              exist.
             </p>
           </article>
-          <article class="panel">
-            <p class="panel-kicker">Extension Flow</p>
-            <h2>Side panel first</h2>
+
+          <article class="feature-card">
+            <p class="panel-kicker">Research Flow</p>
+            <h2>Outside evidence, still in one lane.</h2>
             <p>
-              The experience is built around Chrome’s side panel so you can read, compare, and ask questions without
-              constantly swapping tabs.
+              When the question needs more than the current page, the assistant can branch into web research while
+              keeping the result tied back to the page that started the request.
             </p>
           </article>
-          <article class="panel">
-            <p class="panel-kicker">Public Links</p>
-            <h2>Support and policy ready</h2>
+
+          <article class="feature-card">
+            <p class="panel-kicker">Why It Feels Different</p>
+            <h2>Built around concentration, not tab sprawl.</h2>
             <p>
-              This site is meant to be used as the extension’s public reference page for support, release notes, and a
-              privacy policy URL.
+              The interface favors short loops: inspect, ask, compare, decide. That makes it better suited to focused
+              evaluation than a separate full-tab research app.
             </p>
           </article>
         </section>
 
-        <section class="wide-panel">
-          <div>
-            <p class="panel-kicker">For Publishing</p>
-            <h2>Use this site in your extension listing</h2>
-          </div>
-          <p>
-            Once GitHub Pages is enabled, this site will live at
-            <code>https://&lt;your-user&gt;.github.io/&lt;your-repo&gt;/</code>.
-            You can use that URL for your Chrome Web Store support page, homepage, or privacy policy reference.
-          </p>
+        <section class="story-grid" aria-label="Workflow">
+          <article class="story-panel">
+            <p class="panel-kicker">How It Works</p>
+            <ol class="workflow-list">
+              <li>
+                <strong>Start from the page.</strong>
+                Ask about the article, product, tool, or screen already open in the browser.
+              </li>
+              <li>
+                <strong>Pull in outside context.</strong>
+                The extension can collect additional public sources when the answer needs comparison or verification.
+              </li>
+              <li>
+                <strong>Return a grounded answer.</strong>
+                The output keeps page evidence separate from outside evidence so decisions are easier to trust.
+              </li>
+            </ol>
+          </article>
+
+          <article class="story-panel story-panel-accent">
+            <p class="panel-kicker">Public Reference</p>
+            <h2>This site is ready to be used in your extension listing.</h2>
+            <p>
+              Use this homepage as the support or product reference URL, and use the privacy page as the Chrome Web
+              Store privacy policy link.
+            </p>
+            <div class="site-links">
+              <a href="./privacy.html">Open Privacy Policy</a>
+              <a href="https://github.com/chillysbabybackribs/Goldenboy-Research-Extension">View GitHub Repository</a>
+            </div>
+          </article>
         </section>
       </main>
     </div>
