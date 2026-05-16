@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.zip
+
+# Local probe/debug output
+e2e-*.json

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "AI Search Assistant",
+  "short_name": "AI Search",
+  "description": "Ask an AI assistant to answer questions, read the active page, and research web sources you choose.",
+  "version": "0.0.1",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["activeTab", "sidePanel", "storage", "tabs", "scripting"],
+  "host_permissions": ["https://api.anthropic.com/*", "http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "Open AI Search Assistant",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://api.anthropic.com https://www.google.com; img-src 'self' data:"
+  }
+}
